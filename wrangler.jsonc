@@ -8,8 +8,12 @@
     "binding": "ASSETS",
     "run_worker_first": [
       "/sitemap.xml",
-      "/robots.txt"
+      "/robots.txt",
+      "/api/*"
     ]
   },
-  "main": "src/worker.js"
+  "main": "src/worker.js",
+  "vars": {
+    "TRACK_URL": ""
+  }
 }
