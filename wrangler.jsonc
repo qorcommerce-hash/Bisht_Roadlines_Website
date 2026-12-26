@@ -14,6 +14,6 @@
   },
   "main": "src/worker.js",
   "vars": {
-    "TRACK_URL": ""
+    "TRACK_URL": "https://script.google.com/macros/s/AKfycbxVorNPrpvt72f-Z-V4AjC3rs3h7Ik_QX5j38Km4RGLWut6AyA3hpXTjbtiQzDcDLJj/exec"
   }
 }
